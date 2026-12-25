@@ -260,3 +260,7 @@ August Muzzle,muzzle,N/A,critical-hit-chance:15%
 August Underbarrel,underbarrel,N/A,accuracy:20%
 Sheriff Muzzle,muzzle,N/A,critical-hit-chance:15%
 Big Alejandro Muzzle,muzzle,N/A,critical-hit-chance:15%
+Sentinel Optics,optics,N/A,headshot-damage:20%
+Sentinel Magazine,magazine,N/A,magazine-size:20
+Sentinel Muzzle,muzzle,N/A,critical-hit-chance:15%
+Sentinel Underbarrel,underbarrel,N/A,critical-hit-damage:10%

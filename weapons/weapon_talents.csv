@@ -164,3 +164,5 @@ Voracious,N/A,"This weapon deals increased Amplified Damage proportionate to the
 Convergent,N/A,"2 bullet hits to the body from this weapon build a stack. At 25 stacks, all stacks will be consumed upon your next reload to grant +100% Accuracy and +150% Headshot Damage for 10s. While the bonuses are active, 4 bullet hits will build a stack instead."
 Technophobia,assault-rifle|smg|lmg|rifle|marksman-rifle|shotgun|pistol,Deal +30% Amplified Damage to Skill Proxies and Mechanical Enemies.
 Perfect Technophobia,N/A,Deal +50% Amplified Damage to Skill Proxies and Mechanical Enemies.
+On My Mark,N/A,"Aim at an enemy to mark them, you have 20 seconds to mark additional enemies. Damage dealt to marked targets is amplified by 10% for each additional enemy marked, however damage will be split among all marked targets before clearing the marks."
+Subjugate,N/A,Deploying a Guardian Skill grants and refreshes a stack of +15% Amplified Damage for 20s and removes 12s from the cooldown of any other Guardian Skill. Maximum active stacks is 2.
